@@ -8,7 +8,7 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://zyro-downloads.pages.dev/latest/ZyroClient-Windows-x64-Setup.exe",
+      "url": "https://zyro-downloads.pages.dev/releases/v0.0.1-test/ZyroClient-Windows-x64-Setup.exe",
       "hash": "3d510239d4c409bda906744da2a2439de9a2424053f9f5cf461937f21935d6cc"
     }
   },
@@ -27,7 +27,7 @@
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://zyro-downloads.pages.dev/latest/ZyroClient-Windows-x64-Setup.exe"
+        "url": "https://zyro-downloads.pages.dev/releases/v$version/ZyroClient-Windows-x64-Setup.exe"
       }
     }
   }
