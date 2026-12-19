@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0-beta",
+  "version": "2.1.2-beta",
   "description": "A native Minecraft launcher written in Rust.",
   "homepage": "https://zyro-client.pages.dev/",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://zyro-client.pages.dev/download/windows/2.0.0-beta",
-      "hash": "c86bc0e81531636aa2a0cffafccf5d605ca8880e798c5b98eb5b15057f59c93e"
+      "url": "https://zyro-client.pages.dev/download/windows/2.1.2-beta",
+      "hash": "a9304ede7c9feeff39845c586d5171a76deb96860abcc51e1426ae41768a0825"
     }
   },
   "innosetup": true,
